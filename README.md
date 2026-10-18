@@ -48,6 +48,8 @@ A curated collection of the best applications built specifically for macOS.
   - [Disk & Storage](#disk-storage)
   - [Security & Privacy](#security-privacy)
   - [System Optimization](#system-optimization)
+- [**Media & Entertainment**](#media-entertainment)
+  - [Video Players](#video-players)
 - [**Writing & Docs**](#writing-docs)
   - [Word Processors](#word-processors)
 - [**Internet & Network**](#internet-network)
@@ -191,6 +193,14 @@ A curated collection of the best applications built specifically for macOS.
 ### System Optimization
 
 - [**Unfumble**](https://unfumble.app/) 🔓 🌐 - Autopilot for your keyboard
+
+## Media & Entertainment
+
+### Video Players
+
+- [**IINA**](https://iina.io/) 🆓 🌐 - The modern media player for macOS
+- [**Infuse**](https://firecore.com/infuse) 🔓 🌐 - The elegant video player for your Apple devices
+- [**VLC Media Player**](https://www.videolan.org/vlc/download-macosx.html) 🆓 🌐 - The cross-platform, open-source multimedia framework
 
 ## Writing & Docs
 
