@@ -123,6 +123,7 @@ A curated collection of the best applications built specifically for macOS.
 
 - [**Maccy**](https://maccy.app/) 🔓 🌐 - Lightweight, native clipboard manager for macOS.
 - [**Paste**](https://pasteapp.io/special/?aff=dheeraj) 🔄 🌐 - The visual clipboard manager for Mac, iPhone, and iPad.
+- [**PasteBoard**](https://bilgu.com/pasteboard) 🆓 ⚡️ - Your Mac clipboard, reimagined for speed.
 - [**PastePal**](https://apps.apple.com/us/app/clipboard-manager-pastepal/id1503446680?platform=mac) 🔓 🌐 - Universal clipboard manager for Mac, iPhone, and iPad.
 
 ### Menu Bar Apps
