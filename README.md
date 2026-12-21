@@ -109,6 +109,7 @@ A curated collection of the best applications built specifically for macOS.
 - [**Bear**](https://bear.app/) 🔓 ⚡️ - Write beautifully. Think clearly.
 - [**Notion**](https://www.notion.com/) 🔓 🌐 - Your wiki, docs, and projects. Together.
 - [**Obsidian**](https://obsidian.md/) 🔓 🌐 - Sharpen your thinking.
+- [**ReMynd**](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Task Management
 
